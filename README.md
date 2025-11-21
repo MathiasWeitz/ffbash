@@ -21,7 +21,7 @@ this script takes two parameters and a filename
 
 ``0``	any integer. Amount of rows. The ratio and the size of the video is used to calculate the amount of columns and the frames needed to fill the thumb.
 
-example for a movie format poster with 5 rows.
+ex`ample for a movie format poster with 5 rows.
 ```
 ./videoThumb.sh 8x13 5 "filename.mp4"
 ```
